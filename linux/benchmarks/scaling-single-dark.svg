@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<text x="58" y="26" fill="#e6edf3" font-size="16" font-weight="600">Single-command GET throughput</text>
+<line x1="58" y1="322.0" x2="700" y2="322.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="326.0" fill="#8b949e" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="277.0" x2="700" y2="277.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="281.0" fill="#8b949e" text-anchor="end" font-size="11">1</text>
+<line x1="58" y1="232.0" x2="700" y2="232.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="236.0" fill="#8b949e" text-anchor="end" font-size="11">2</text>
+<line x1="58" y1="187.0" x2="700" y2="187.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="191.0" fill="#8b949e" text-anchor="end" font-size="11">3</text>
+<line x1="58" y1="142.0" x2="700" y2="142.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="146.0" fill="#8b949e" text-anchor="end" font-size="11">4</text>
+<line x1="58" y1="97.0" x2="700" y2="97.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="101.0" fill="#8b949e" text-anchor="end" font-size="11">5</text>
+<line x1="58" y1="52.0" x2="700" y2="52.0" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="56.0" fill="#8b949e" text-anchor="end" font-size="11">6</text>
+<line x1="58" y1="322" x2="700" y2="322" stroke="#484f58" stroke-width="1"/>
+<rect x="613" y="14" width="11" height="11" rx="2" fill="#f0883e"/>
+<text x="629" y="24" fill="#8b949e" font-size="12">Dragonfly</text>
+<rect x="568" y="14" width="11" height="11" rx="2" fill="#58a6ff"/>
+<text x="584" y="24" fill="#8b949e" font-size="12">rcc</text>
+<rect x="89.5" y="281.1" width="47.8" height="40.9" rx="2" fill="#58a6ff"/>
+<text x="113.4" y="275.1" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">0.91</text>
+<rect x="139.2" y="287.8" width="47.8" height="34.2" rx="2" fill="#f0883e"/>
+<text x="163.1" y="281.8" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">0.76</text>
+<text x="138.2" y="342.0" fill="#8b949e" text-anchor="middle" font-size="12">8</text>
+<rect x="250.0" y="236.9" width="47.8" height="85.1" rx="2" fill="#58a6ff"/>
+<text x="273.9" y="230.9" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">1.89</text>
+<rect x="299.8" y="245.1" width="47.8" height="76.9" rx="2" fill="#f0883e"/>
+<text x="323.6" y="239.1" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">1.71</text>
+<text x="298.8" y="342.0" fill="#8b949e" text-anchor="middle" font-size="12">16</text>
+<rect x="410.5" y="164.5" width="47.8" height="157.5" rx="2" fill="#58a6ff"/>
+<text x="434.4" y="158.5" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">3.50</text>
+<rect x="460.2" y="185.7" width="47.8" height="136.3" rx="2" fill="#f0883e"/>
+<text x="484.1" y="179.7" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">3.03</text>
+<text x="459.2" y="342.0" fill="#8b949e" text-anchor="middle" font-size="12">32</text>
+<rect x="571.0" y="145.6" width="47.8" height="176.4" rx="2" fill="#58a6ff"/>
+<text x="594.9" y="139.6" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">3.92</text>
+<rect x="620.8" y="127.2" width="47.8" height="194.8" rx="2" fill="#f0883e"/>
+<text x="644.6" y="121.2" fill="#e6edf3" text-anchor="middle" font-size="11" font-weight="600">4.33</text>
+<text x="619.8" y="342.0" fill="#8b949e" text-anchor="middle" font-size="12">48</text>
+<text x="379" y="370" fill="#8b949e" text-anchor="middle" font-size="11">server vCPU  ·  million ops/sec, higher is better</text>
+</svg>
